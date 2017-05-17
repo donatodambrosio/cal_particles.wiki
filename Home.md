@@ -9,3 +9,4 @@ In order to compile the project
 2. Use CMake to generate the makefile
 3. Use Make to compile
 
+[[Another page|https://github.com/donatodambrosio/cal_particles/wiki/Another-page]]
